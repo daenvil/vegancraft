@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.9] - 2026-12-18
+## [1.9] - 2026-12-16
 
 - Ice balls can now be crafted from packed ice
 - Fixed bug where hot air balloons could drop xp

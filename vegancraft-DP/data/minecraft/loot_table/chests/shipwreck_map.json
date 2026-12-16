@@ -21,9 +21,7 @@
 								"type": "filtered",
 								"item_filter": {
 									"predicates": {
-										"minecraft:map_id": {
-
-										}
+										"minecraft:map_id": {}
 									}
 								},
 								"on_fail": {

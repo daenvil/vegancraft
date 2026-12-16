@@ -23,9 +23,7 @@
 	"gives": {
 		"id": "emerald",
 		"count": 4,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 2
 }

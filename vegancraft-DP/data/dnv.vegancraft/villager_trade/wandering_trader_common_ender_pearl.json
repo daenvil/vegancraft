@@ -2,15 +2,11 @@
 	"wants": {
 		"id": "emerald",
 		"count": 5,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "ender_pearl",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 6
 }

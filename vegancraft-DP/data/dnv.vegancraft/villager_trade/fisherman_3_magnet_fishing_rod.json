@@ -2,9 +2,7 @@
 	"wants": {
 		"id": "emerald",
 		"count": 15,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "fishing_rod",

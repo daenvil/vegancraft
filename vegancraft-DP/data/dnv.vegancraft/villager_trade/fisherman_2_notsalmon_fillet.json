@@ -23,9 +23,7 @@
 	"additional_wants": {
 		"id": "emerald",
 		"count": 2,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "salmon",

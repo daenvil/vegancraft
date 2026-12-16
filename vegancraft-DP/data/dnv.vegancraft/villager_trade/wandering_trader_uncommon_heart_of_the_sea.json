@@ -2,15 +2,11 @@
 	"wants": {
 		"id": "emerald",
 		"count": 5,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "heart_of_the_sea",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 4
 }

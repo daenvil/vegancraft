@@ -1,9 +1,7 @@
 {
 	"wants": {
 		"id": "emerald",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "cooked_porkchop",

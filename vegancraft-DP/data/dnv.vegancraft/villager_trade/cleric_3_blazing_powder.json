@@ -23,9 +23,7 @@
 	},
 	"gives": {
 		"id": "emerald",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 12,
 	"reputation_discount": 0.05,

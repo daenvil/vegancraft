@@ -1,4 +1,4 @@
-# Vegancraft Resourcepack v1.8
+# Vegancraft Resourcepack v1.9
 
 This resourcepack contains all the required resources for every Vegancraft datapack by Daenvil, including:
 
@@ -17,7 +17,7 @@ Read more on: https://daenvil.github.io/MCDatapacks/vegancraft.html
   - On my website: https://daenvil.github.io/MCDatapacks/vegancraft.html
   - On GitHub: https://www.github.com/daenvil/vegancraft
 
-- This version was published on the 7th of October 2026. Check the webpages above for possible updates.
+- This version was published on the 16th of December 2026. Check the webpages above for possible updates.
 
 ## Installation
 

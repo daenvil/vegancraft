@@ -1,4 +1,4 @@
-# Craftable Sulfur Cubes (v1.0.1, for Minecraft 26.3+)
+# Craftable Sulfur Cubes (v1.0.2, for Minecraft 26.4+)
 
 This datapack adds inanimate sulfur cubes that can be crafted.
 
@@ -6,7 +6,7 @@ This datapack adds inanimate sulfur cubes that can be crafted.
 
   - On my website: https://daenvil.github.io/MCDatapacks/craftable_sulfur_cubes.html
 
-- This version was published on the 7th of October 2026. Check the webpages above for possible updates.
+- This version was published on the 16th of December 2026. Check the webpages above for possible updates.
 
 ## Installation
 

@@ -360,9 +360,7 @@
 											{
 												"type": "entity_properties",
 												"entity": "this",
-												"predicate": {
-
-												}
+												"predicate": {}
 											},
 											{
 												"type": "entity_scores",

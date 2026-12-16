@@ -38,7 +38,6 @@
 									{
 										"type": "limit_count",
 										"limit": {
-											"type": "uniform",
 											"max": 9
 										}
 									},
@@ -82,9 +81,7 @@
 											{
 												"type": "entity_properties",
 												"entity": "this",
-												"predicate": {
-
-												}
+												"predicate": {}
 											},
 											{
 												"type": "entity_scores",

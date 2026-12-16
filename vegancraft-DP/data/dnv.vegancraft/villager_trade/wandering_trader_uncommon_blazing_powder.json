@@ -2,9 +2,7 @@
 	"wants": {
 		"id": "emerald",
 		"count": 5,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "blaze_powder",

@@ -2,15 +2,11 @@
 	"wants": {
 		"id": "emerald",
 		"count": 15,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "trial_key",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 1
 }

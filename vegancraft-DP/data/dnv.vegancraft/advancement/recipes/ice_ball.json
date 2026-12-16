@@ -1,0 +1,89 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_packed_ice": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "packed_ice"
+					}
+				]
+			}
+		},
+		"has_ice_ball": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "ice_ball"
+					}
+				]
+			}
+		},
+		"has_blue_ice": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "blue_ice"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "recipe_unlocked",
+			"conditions": {
+				"recipes": "dnv.vegancraft:ice_ball"
+			}
+		},
+		"frostbite_hurt_player": {
+			"trigger": "entity_hurt_player",
+			"conditions": {
+				"damage": {
+					"source_entity": {
+						"entity_type": "frostbite"
+					}
+				}
+			}
+		},
+		"player_hurt_frostbite": {
+			"trigger": "player_hurt_entity",
+			"conditions": {
+				"entity": {
+					"type": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "frostbite"
+					}
+				}
+			}
+		},
+		"ice_ball_hurt_player": {
+			"trigger": "entity_hurt_player",
+			"conditions": {
+				"damage": {
+					"source_entity": {
+						"entity_type": "ice_ball"
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_packed_ice",
+			"has_ice_ball",
+			"has_blue_ice",
+			"has_the_recipe",
+			"frostbite_hurt_player",
+			"player_hurt_frostbite",
+			"ice_ball_hurt_player"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"dnv.vegancraft:ice_ball"
+		]
+	}
+}

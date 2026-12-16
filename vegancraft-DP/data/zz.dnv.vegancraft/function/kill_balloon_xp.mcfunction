@@ -1,0 +1,1 @@
+execute as @e[type=item] if items entity @s contents happy_ghast_spawn_egg[custom_data~{"dnv.balloon":true}] at @s run kill @e[type=experience_orb,distance=..1]

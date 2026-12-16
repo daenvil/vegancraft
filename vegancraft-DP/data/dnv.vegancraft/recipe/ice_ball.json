@@ -1,0 +1,10 @@
+{
+	"type": "crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"packed_ice"
+	],
+	"result": {
+		"id": "ice_ball"
+	}
+}

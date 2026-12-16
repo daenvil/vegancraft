@@ -1,0 +1,24 @@
+{
+	"criteria": {
+		"player_killed_happy_ghast": {
+			"trigger": "player_killed_entity",
+			"conditions": {
+				"entity": {
+					"type": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "happy_ghast"
+					},
+					"entity_tags": {
+						"all_of": [
+							"dnv.balloon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "zz.dnv.vegancraft:slots/on_killed_balloon"
+	}
+}

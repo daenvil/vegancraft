@@ -2,15 +2,11 @@
 	"wants": {
 		"id": "wheat",
 		"count": 20,
-		"components": {
-
-		}
+		"components": {}
 	},
 	"gives": {
 		"id": "emerald",
-		"components": {
-
-		}
+		"components": {}
 	},
 	"max_uses": 16,
 	"reputation_discount": 0.05,

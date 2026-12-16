@@ -15,9 +15,7 @@
 							{
 								"type": "entity_properties",
 								"entity": "this",
-								"predicate": {
-
-								}
+								"predicate": {}
 							}
 						]
 					},
@@ -55,9 +53,7 @@
 											{
 												"type": "entity_properties",
 												"entity": "this",
-												"predicate": {
-
-												}
+												"predicate": {}
 											},
 											{
 												"type": "entity_scores",
@@ -159,9 +155,7 @@
 											{
 												"type": "entity_properties",
 												"entity": "this",
-												"predicate": {
-
-												}
+												"predicate": {}
 											},
 											{
 												"type": "entity_scores",

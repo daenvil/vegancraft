@@ -1,4 +1,4 @@
-# Hot Air Balloons (v1.0.3, for Minecraft 26.3+)
+# Hot Air Balloons (v1.0.4, for Minecraft 26.4+)
 
 This datapack adds hot air balloons, an alternative to riding ghasts.
 
@@ -6,7 +6,7 @@ This datapack adds hot air balloons, an alternative to riding ghasts.
 
   - On my website: https://daenvil.github.io/MCDatapacks/balloons.html
 
-- This version was published on the 7th of October 2026. Check the webpages above for possible updates.
+- This version was published on the 16th of December 2026. Check the webpages above for possible updates.
 
 ## Installation
 

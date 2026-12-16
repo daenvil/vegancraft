@@ -237,6 +237,11 @@
 				},
 				{
 					"type": "item",
+					"weight": 3,
+					"name": "minecraft:chiseled_soulshale"
+				},
+				{
+					"type": "item",
 					"weight": 4,
 					"modifier": {
 						"type": "set_count",

@@ -1,4 +1,4 @@
-# Magnet Fishing (v2.2.6, for Minecraft 26.3+)
+# Magnet Fishing (v2.2.7, for Minecraft 26.4+)
 
 A datapack that adds a magnet fishing rod, with which you can fish iron and iron items. Craft the magnet rod with a regular fishing rod, an iron ingot, and redstone dust.
 
@@ -6,12 +6,12 @@ A datapack that adds a magnet fishing rod, with which you can fish iron and iron
 
   - On my website: https://daenvil.github.io/MCDatapacks/magnet_fishing.html
 
-- This version was published on the 7th of October 2026. Check the webpages above for possible updates.
+- This version was published on the 16th of December 2026. Check the webpages above for possible updates.
 
 ## Installation
 
 - Drop the datapack zip file inside the "datapacks" folder of your world folder (<your minecraft folder>/saves/<your world>/datapacks/).
-- OPTIONAL: drop the resourcepack zip file ("vegancraft-RP_v1.8.zip") inside the "resourcepacks" folder of your minecraft folder. If you don't have the resourcepack, download it from the PlanetMinecraft page above.
+- OPTIONAL: drop the resourcepack zip file ("vegancraft-RP_v1.9.zip") inside the "resourcepacks" folder of your minecraft folder. If you don't have the resourcepack, download it from the PlanetMinecraft page above.
 
 ## Features
 
